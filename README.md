@@ -1,16 +1,12 @@
 # 🌿 PlantScan Maroc
 
-Application mobile de reconnaissance et détection de maladies des plantes, développée dans le cadre d'un Projet de Fin d'Année (PFA) à l'EMSI Tanger.
+Application mobile de reconnaissance et détection de maladies des plantes, développée dans le cadre d'un Projet de Fin d'Année (PFA) à l'EMSI.
 
 ---
 
 ## 👩‍💻 Réalisatrices
 
 - **Tayebi Fatima Zahra**
-- **Sara Naim**
-
-Étudiantes en 4ème année — Spécialité IA & Data Science  
-École Marocaine des Sciences de l'Ingénieur (EMSI), Tanger
 
 ---
 
