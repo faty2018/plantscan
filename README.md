@@ -80,6 +80,11 @@ pip install -r requirements.txt
 python app.py
 ```
 
+Pour activer les conseils personnalisés, copiez `backend/.env.example` en
+`backend/.env` et remplacez la valeur de `OPENAI_API_KEY`. Le fichier `.env`
+local est ignoré par Git. Sans clé, l'API démarre quand même, mais les conseils
+personnalisés ne sont pas disponibles.
+
 Le serveur tourne sur `http://0.0.0.0:5000`
 
 ### Frontend
