@@ -4,7 +4,7 @@ Application mobile de reconnaissance et détection de maladies des plantes, dév
 
 ---
 
-## 👩‍💻 Réalisatrices
+## 👩‍💻 Réalisatrice
 
 - **Tayebi Fatima Zahra**
 
